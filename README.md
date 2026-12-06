@@ -1,6 +1,6 @@
 ### Jaime Achircano
 
-**Software and Agentinc AI** — Building governed AI agents, cloud-native systems, and full-stack applications across **C# / .NET**, **TypeScript**, **Python**, and **Kubernetes**.
+**Software and Agentinc AI**  Building governed AI agents, cloud-native systems, and full stack applications across, **TypeScript**, **Python**, and **Kubernetes**.
 
 ---
 
