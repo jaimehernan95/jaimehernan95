@@ -1,13 +1,13 @@
-### Jaime Achircano
+# Jaime Achircano
 
-Software developer in Toronto. I build practical AI agents, cloud-native tools, and full-stack apps.
+Software engineer in Markham, Ontario. I build production web applications and applied AI tools with human review.
 
-**Stack:** TypeScript · Python · C# / .NET · Kubernetes · Render
+Stack: C#, .NET, TypeScript, React, Node.js, Python, SQL
 
-#### Featured projects
+## Featured projects
 
-- **[HandoffLine](https://github.com/jaimehernan95/handoffline)** — A home-care aide calls, confirms the visit, and the next aide hears the handoff. [Live demo](https://handoffline.onrender.com/)
-- **[NoteProof](https://github.com/jaimehernan95/noteproof)** — Turns lecture notes into a quiz that cites every answer. [Live demo](https://noteproof-93sg.onrender.com)
-- **[AI SRE Governance Console](https://github.com/jaimehernan95/ai-sre-governance-console)** — Human approval, policy checks, and FinOps guardrails for Kubernetes agents.
-- **[James Walker AI Gamebook](https://github.com/jaimehernan95/jameswalker-ai-gamebook)** — Interactive AI narrative gamebook. [Live demo](https://jameswalker-ai-gamebook.onrender.com/)
-- **[CareerCloud (.NET 8)](https://github.com/jaimehernan95/CareerCloudA)** — Multi-tier job portal backend with EF Core, REST, gRPC, and CI tests.
+- [CareRoute](https://github.com/jaimehernan95/careroute): Mobile clinic scheduling with a safety check that blocks emergency symptoms. [Live demo](https://careroute-4eos.onrender.com)
+- [PrivacyLens](https://github.com/jaimehernan95/privacylens): Explains suspicious messages, privacy notices, and breach letters in plain language. [Live demo](https://privacylens-8vbz.onrender.com)
+- [Mirror Interview Coach](https://github.com/jaimehernan95/mirror-interview-coach): Interview coach with governed memory and vector search. [Live demo](https://mirror-interview-coach.onrender.com)
+- [NoteProof](https://github.com/jaimehernan95/noteproof): Turns lecture notes into a quiz that cites every answer. [Live demo](https://noteproof-93sg.onrender.com)
+- [HandoffLine](https://github.com/jaimehernan95/handoffline): Voice handoff demo for home-care aides. [Live demo](https://handoffline.onrender.com)
